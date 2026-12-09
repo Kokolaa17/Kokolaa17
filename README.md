@@ -18,8 +18,6 @@ I have a solid foundation in both Front-End (HTML, CSS, SCSS, JavaScript, TypeSc
  
 ⚫ **Personal Qualities:** Responsible, Self-Disciplined, Detail-Oriented, Adaptable
  
-⚫ **Collaboration:** Strong communicator, Team Oriented, Quick Learner
- 
 <h2>Featured Projects</h2>
  
 🛒 **[PrimeTech](https://github.com/Kokolaa17/PrimeTech-FullStack)** — Full-stack e-commerce platform for electronics (Angular + .NET)
